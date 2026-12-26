@@ -2,308 +2,452 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080e1c">
+  <meta name="description" content="Philip Andrew Catungal - BSIT student, aspiring IT professional, and freelance photographer based in Pangasinan, Philippines.">
+  <title>Philip Andrew Catungal | IT Portfolio</title>
 
-    <meta name="description" content="Philip Andrew Catungal's personal portfolio showcasing web development, IT skills, and projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <title>Philip Andrew Catungal |  Portfolio</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
-    <header class="navbar">
-        <a href="#home" class="logo">PHILIP<span>.</span></a>
+  <div class="background-glow"></div>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+  <!-- NAVIGATION -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">
+        <span class="logo-bracket">&lt;</span>PC<span class="logo-bracket">/&gt;</span>
+      </a>
 
-        <nav class="nav-links" id="navLinks">
-            <a href="#home" class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact" class="nav-contact">Let's Talk <span>↗</span></a>
-        </nav>
-    </header>
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false"
+        aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
 
-    <main>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="assets/Philip-Andrew-Catungal-CV.pdf"
+          class="nav-resume" target="_blank" rel="noopener">My CV ↗</a></li>
+      </ul>
+    </nav>
+  </header>
 
-        <!-- HERO SECTION -->
-        <section class="hero" id="home">
+  <main>
 
-            <div class="hero-content">
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
 
-                <div class="availability">
-                    <span class="status-dot"></span>
-                    OPEN TO OPPORTUNITIES
-                </div>
+        <div class="hero-content reveal">
+          <div class="availability">
+            <span class="status-dot"></span>
+            OPEN TO OPPORTUNITIES
+          </div>
 
-                <p class="eyebrow">HELLO, I'M PHILIP ANDREW</p>
+          <p class="eyebrow">HELLO, I'M</p>
 
-                <h1>
-                    Building ideas<br>
-                    into <span>digital</span><br>
-                    experiences.
-                </h1>
+          <h1>
+            Philip Andrew
+            <span class="gradient-text">Catungal.</span>
+          </h1>
 
-                <p class="hero-description">
-                    A 4th-year BSIT student passionate about
-                    technology, web development, and solving
-                    real-world problems through digital solutions.
-                </p>
+          <h2 class="hero-subtitle">
+            BSIT Student <span>|</span> Aspiring IT Professional
+          </h2>
 
-                <div class="hero-buttons">
-                    <a href="#projects" class="primary-btn">
-                        Explore My Work <span>↗</span>
-                    </a>
+          <p class="hero-description">
+            An aspiring IT professional passionate about technology,
+            web development, troubleshooting, and continuously learning
+            new skills to build practical digital solutions.
+          </p>
 
-                    <a href="#contact" class="secondary-btn">
-                        Get In Touch
-                    </a>
-                </div>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              Explore My Work <span>↗</span>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              Get In Touch
+            </a>
+          </div>
 
-                <div class="hero-socials">
-                    <span>BASED IN THE PHILIPPINES</span>
-                    <span class="social-divider"></span>
-                    <span>BS INFORMATION TECHNOLOGY</span>
-                </div>
+          <div class="hero-socials">
+            <a href="https://github.com/t1feydd"
+              target="_blank" rel="noopener">GitHub ↗</a>
+            <span class="social-divider"></span>
+            <a href="mailto:philipandrewcatungal@gmail.com">Email ↗</a>
+            <span class="social-divider"></span>
+            <span>Philippines</span>
+          </div>
+        </div>
 
+        <div class="hero-visual reveal">
+          <div class="photo-frame">
+            <div class="photo-decoration"></div>
+            <img
+              src="assets/images/profile.jpg"
+              alt="Professional photograph of Philip Andrew Catungal"
+              class="profile-photo"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+            >
+            <div class="photo-placeholder">
+              <span>PC</span>
+              <small>ADD YOUR PHOTO</small>
             </div>
+          </div>
 
-            <!-- HERO VISUAL -->
-            <div class="hero-visual">
-
-                <div class="glow"></div>
-
-                <div class="visual-card">
-
-                    <div class="visual-top">
-                        <span>PERSONAL PORTFOLIO</span>
-                        <span class="visual-dot"></span>
-                    </div>
-
-                    <div class="profile-placeholder">
-                        <span>PAC</span>
-                    </div>
-
-                    <div class="visual-bottom">
-                        <h3>Philip Andrew Catungal</h3>
-                        <p>IT Student & Aspiring Professional</p>
-                    </div>
-
-                    <div class="visual-number">01 / 2026</div>
-
-                </div>
-
-                <div class="floating-tag tag-one">
-                    <span class="tag-icon">⌘</span>
-                    Web Development
-                </div>
-
-                <div class="floating-tag tag-two">
-                    <span class="tag-icon">✦</span>
-                    Always Learning
-                </div>
-
+          <div class="floating-card floating-top">
+            <span class="floating-icon">⌘</span>
+            <div>
+              <strong>BSIT</strong>
+              <small>Information Technology</small>
             </div>
+          </div>
 
-            <div class="scroll-indicator">
-                <span></span>
-                SCROLL TO EXPLORE
+          <div class="floating-card floating-bottom">
+            <span class="floating-icon blue-icon">✦</span>
+            <div>
+              <strong>Always Learning</strong>
+              <small>Growing through experience</small>
             </div>
+          </div>
+        </div>
 
-        </section>
+      </div>
 
-        <!-- ABOUT SECTION -->
-        <section class="section about" id="about">
+      <div class="hero-bottom container">
+        <span>BASED IN PANGASINAN, PHILIPPINES</span>
+        <a href="#about">SCROLL TO EXPLORE ↓</a>
+      </div>
+    </section>
 
-            <div class="section-heading">
-                <span class="section-label">01 / ABOUT ME</span>
-                <h2>A little about <span>myself.</span></h2>
-            </div>
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">01 / GET TO KNOW ME</span>
+          <h2>About <span class="gradient-text">Me.</span></h2>
+          <p>A little background about who I am and what I do.</p>
+        </div>
 
-            <div class="about-content">
-                <p>
-                    I'm Philip Andrew Catungal, a 4th-year Bachelor
-                    of Science in Information Technology student at
-                    Binalatongan Community College.
-                </p>
-
-                <p>
-                    I'm continuously developing my knowledge in
-                    web development, programming, computer systems,
-                    and technical troubleshooting. I enjoy learning
-                    new technologies and creating practical digital
-                    solutions.
-                </p>
-            </div>
-
-        </section>
-
-        <!-- SKILLS SECTION -->
-        <section class="section skills" id="skills">
-
-            <div class="section-heading">
-                <span class="section-label">02 / MY EXPERTISE</span>
-                <h2>Tools I work <span>with.</span></h2>
-            </div>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <span>01</span>
-                    <h3>HTML & CSS</h3>
-                    <p>Website structure and styling.</p>
-                </div>
-
-                <div class="skill-card">
-                    <span>02</span>
-                    <h3>JavaScript</h3>
-                    <p>Interactive website functionality.</p>
-                </div>
-
-                <div class="skill-card">
-                    <span>03</span>
-                    <h3>PHP & Laravel</h3>
-                    <p>Backend development and web systems.</p>
-                </div>
-
-                <div class="skill-card">
-                    <span>04</span>
-                    <h3>MySQL</h3>
-                    <p>Database management and queries.</p>
-                </div>
-
-                <div class="skill-card">
-                    <span>05</span>
-                    <h3>IT Support</h3>
-                    <p>Computer maintenance and troubleshooting.</p>
-                </div>
-
-                <div class="skill-card">
-                    <span>06</span>
-                    <h3>Git & GitHub</h3>
-                    <p>Version control and project management.</p>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- PROJECTS SECTION -->
-        <section class="section projects" id="projects">
-
-            <div class="section-heading">
-                <span class="section-label">03 / SELECTED WORK</span>
-                <h2>Projects I've <span>worked on.</span></h2>
-                <p class="section-description">
-                    A collection of academic and personal development projects.
-                </p>
-            </div>
-
-            <div class="project-grid">
-
-                <article class="project-card">
-                    <div class="project-image project-one">
-                        <span>01</span>
-                        <div class="project-symbol">☕</div>
-                    </div>
-                    <div class="project-info">
-                        <span class="project-type">WEB DEVELOPMENT</span>
-                        <h3>The Haven Brew</h3>
-                        <p>A coffee shop website featuring menu browsing,
-                        user accounts, and an ordering system.</p>
-                        <div class="project-tech">PHP · CSS · JavaScript</div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-image project-two">
-                        <span>02</span>
-                        <div class="project-symbol">🍢</div>
-                    </div>
-                    <div class="project-info">
-                        <span class="project-type">WEB-BASED SYSTEM</span>
-                        <h3>Fely's Best Takoyaki</h3>
-                        <p>A proposed online ordering system for a
-                        takoyaki and milk tea business.</p>
-                        <div class="project-tech">PHP · MySQL · HTML · CSS</div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-image project-three">
-                        <span>03</span>
-                        <div class="project-symbol">⚙</div>
-                    </div>
-                    <div class="project-info">
-                        <span class="project-type">CAPSTONE PROJECT</span>
-                        <h3>Industrial Trading System</h3>
-                        <p>A system development project focused on
-                        industrial gas and stainless steel trading.</p>
-                        <div class="project-tech">System Analysis · Web Development</div>
-                    </div>
-                </article>
-
-            </div>
-
-            <p class="project-note">
-                Selected projects are being documented and organized.
-                More work will be added as development progresses.
-            </p>
-
-        </section>
-
-        <!-- CONTACT SECTION -->
-        <section class="section contact" id="contact">
-
-            <span class="section-label">04 / GET IN TOUCH</span>
-
-            <h2>Have a project or<br>
-                opportunity in <span>mind?</span>
-            </h2>
+        <div class="about-grid">
+          <div class="about-main glass-card reveal">
+            <span class="card-label">MY INTRODUCTION</span>
+            <h3>Building my foundation in the world of technology.</h3>
 
             <p>
-                I'm always open to learning, collaboration,
-                and opportunities to grow professionally.
+              I am a fourth-year Bachelor of Science in Information
+              Technology student at Binalatongan Community College,
+              based in San Carlos City, Pangasinan.
             </p>
 
-            <a href="mailto:philipandrewcatungal@gmail.com"
-               class="primary-btn">
-                Let's Connect <span>↗</span>
-            </a>
+            <p>
+              My interests include web development, computer
+              troubleshooting, IT support, and exploring how
+              technology can solve everyday problems.
+            </p>
 
-            <div class="contact-email">
-                philipandrewcatungal@gmail.com
+            <p>
+              Beyond IT, I also work as a freelance photographer,
+              which has helped me develop creativity, attention
+              to detail, and communication skills.
+            </p>
+          </div>
+
+          <div class="about-details reveal">
+            <div class="detail-card glass-card">
+              <span class="detail-icon">🎓</span>
+              <div>
+                <small>EDUCATION</small>
+                <strong>BS Information Technology</strong>
+                <p>Binalatongan Community College</p>
+              </div>
             </div>
 
-        </section>
+            <div class="detail-card glass-card">
+              <span class="detail-icon">📍</span>
+              <div>
+                <small>LOCATION</small>
+                <strong>San Carlos City</strong>
+                <p>Pangasinan, Philippines</p>
+              </div>
+            </div>
 
-    </main>
+            <div class="detail-card glass-card">
+              <span class="detail-icon">💻</span>
+              <div>
+                <small>CAREER INTEREST</small>
+                <strong>IT & Web Development</strong>
+                <p>Continuously improving technical skills</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <!-- FOOTER -->
-    <footer>
-        <a href="#home" class="logo">PHILIP<span>.</span></a>
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">02 / MY CAPABILITIES</span>
+          <h2>Technical <span class="gradient-text">Skills.</span></h2>
+          <p>Technologies and tools I have worked with or am learning.</p>
+        </div>
 
-        <p>Designed & Developed by Philip Andrew Catungal</p>
+        <div class="skills-grid">
 
-        <p>© <span id="year"></span> All Rights Reserved.</p>
-    </footer>
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3>Web Development</h3>
+            <p>Building and styling web interfaces.</p>
+            <div class="skill-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>PHP</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
 
-    <script src="script.js"></script>
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon">▤</div>
+            <h3>Database & Frameworks</h3>
+            <p>Working with application data and frameworks.</p>
+            <div class="skill-tags">
+              <span>MySQL</span>
+              <span>Laravel</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon">⚙</div>
+            <h3>IT Support</h3>
+            <p>Computer maintenance and basic troubleshooting.</p>
+            <div class="skill-tags">
+              <span>Hardware</span>
+              <span>Software</span>
+              <span>Windows</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon">✦</div>
+            <h3>Creative & Productivity</h3>
+            <p>Digital content and productivity tools.</p>
+            <div class="skill-tags">
+              <span>Canva</span>
+              <span>Photoshop</span>
+              <span>Lightroom</span>
+              <span>MS Office</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">03 / SELECTED WORK</span>
+          <h2>Featured <span class="gradient-text">Projects.</span></h2>
+          <p>Academic and personal projects that showcase my learning journey.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card glass-card reveal">
+            <div class="project-image">
+              <img src="assets/images/felys-takoyaki.png"
+                alt="Fely's Best Takoyaki website screenshot"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder">PROJECT 01</div>
+              <span class="project-number">01</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-category">WEB-BASED SYSTEM</div>
+              <h3>Fely's Best Takoyaki</h3>
+              <p>
+                A proposed web-based ordering system for a takoyaki
+                and milk tea business, designed to organize product
+                presentation and customer ordering.
+              </p>
+              <div class="project-tags">
+                <span>Web Development</span>
+                <span>Ordering System</span>
+                <span>Academic Project</span>
+              </div>
+              <div class="project-links">
+                <span class="project-status">Project showcase</span>
+                <a href="https://github.com/t1feydd"
+                  target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-image">
+              <img src="assets/images/haven-brew.png"
+                alt="The Haven Brew website screenshot"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder">PROJECT 02</div>
+              <span class="project-number">02</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-category">WEB APPLICATION</div>
+              <h3>The Haven Brew</h3>
+              <p>
+                A coffee shop website concept featuring a digital
+                menu, customer registration, login, shopping cart,
+                checkout, and order status interface.
+              </p>
+              <div class="project-tags">
+                <span>PHP</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <span class="project-status">Personal project</span>
+                <a href="https://github.com/t1feydd"
+                  target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-image">
+              <img src="assets/images/menucraft.png"
+                alt="MenuCraft website screenshot"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder">PROJECT 03</div>
+              <span class="project-number">03</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-category">WEB DEVELOPMENT</div>
+              <h3>MenuCraft</h3>
+              <p>
+                A Filipino recipe website concept focused on
+                presenting local dishes through an organized
+                and accessible digital interface.
+              </p>
+              <div class="project-tags">
+                <span>Web Development</span>
+                <span>Filipino Recipes</span>
+                <span>UI Design</span>
+              </div>
+              <div class="project-links">
+                <span class="project-status">Project showcase</span>
+                <a href="https://github.com/t1feydd"
+                  target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="github-banner glass-card reveal">
+          <div>
+            <span class="eyebrow">MORE OF MY WORK</span>
+            <h3>Explore my GitHub repositories.</h3>
+            <p>Visit my GitHub profile to see my code and development progress.</p>
+          </div>
+          <a href="https://github.com/t1feydd"
+            class="btn btn-primary" target="_blank" rel="noopener">
+            Visit GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">04 / MY EXPERIENCE</span>
+          <h2>Beyond <span class="gradient-text">Technology.</span></h2>
+          <p>Experience and skills gained outside the classroom.</p>
+        </div>
+
+        <div class="experience-card glass-card reveal">
+          <div class="experience-icon">📷</div>
+          <div class="experience-content">
+            <span class="project-category">SELF-EMPLOYED · 2021 – PRESENT</span>
+            <h3>Freelance Photographer</h3>
+            <p>San Carlos City, Pangasinan</p>
+            <p>
+              Providing event and portrait photography services
+              while handling photo editing and digital content.
+            </p>
+            <div class="skill-tags">
+              <span>Photography</span>
+              <span>Adobe Lightroom</span>
+              <span>Adobe Photoshop</span>
+              <span>Content Creation</span>
+              <span>Client Communication</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box glass-card reveal">
+          <span class="eyebrow">05 / LET'S CONNECT</span>
+          <h2>Have an opportunity<br>or project in mind?</h2>
+          <p>
+            I'm open to learning opportunities, professional
+            connections, and potential IT-related experiences.
+            Let's get in touch.
+          </p>
+
+          <a href="mailto:philipandrewcatungal@gmail.com"
+            class="btn btn-primary">
+            Send Me an Email ↗
+          </a>
+
+          <div class="contact-details">
+            <a href="mailto:philipandrewcatungal@gmail.com">
+              philipandrewcatungal@gmail.com
+            </a>
+            <a href="https://github.com/t1feydd"
+              target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#home" class="logo">
+        <span class="logo-bracket">&lt;</span>PC<span class="logo-bracket">/&gt;</span>
+      </a>
+      <p>Designed & developed by Philip Andrew Catungal.</p>
+      <span>© <span id="currentYear"></span> All Rights Reserved.</span>
+    </div>
+  </footer>
 
 </body>
 </html>

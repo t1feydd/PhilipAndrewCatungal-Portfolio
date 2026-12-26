@@ -1,63 +1,93 @@
 
-// MOBILE NAVIGATION
+/* =========================================
+   PHILIP ANDREW CATUNGAL
+   PORTFOLIO INTERACTIONS
+========================================= */
 
+// MOBILE NAVIGATION
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
+const navItems = document.querySelectorAll(".nav-link");
 
-menuToggle.addEventListener("click", () => {
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
 
-    const isOpen = navLinks.classList.toggle("show");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation" : "Open navigation"
+    );
+  });
+}
 
-    menuToggle.setAttribute("aria-expanded", isOpen);
-
+// CLOSE MOBILE MENU WHEN A LINK IS CLICKED
+navItems.forEach((link) => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuToggle?.setAttribute("aria-expanded", "false");
+  });
 });
 
-// CLOSE MENU WHEN A LINK IS CLICKED
+// UPDATE COPYRIGHT YEAR
+const currentYear = document.getElementById("currentYear");
 
-document.querySelectorAll(".nav-links a").forEach(link => {
+if (currentYear) {
+  currentYear.textContent = new Date().getFullYear();
+}
 
-    link.addEventListener("click", () => {
+// SCROLL REVEAL ANIMATION
+const revealElements = document.querySelectorAll(".reveal");
 
-        navLinks.classList.remove("show");
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(
+    (entries, observerInstance) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observerInstance.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.12
+    }
+  );
 
-        menuToggle.setAttribute("aria-expanded", "false");
-
-    });
-
-});
-
-// AUTOMATIC COPYRIGHT YEAR
-
-document.getElementById("year").textContent =
-    new Date().getFullYear();
+  revealElements.forEach((element) => {
+    observer.observe(element);
+  });
+} else {
+  revealElements.forEach((element) => {
+    element.classList.add("visible");
+  });
+}
 
 // ACTIVE NAVIGATION LINK
+const sections = document.querySelectorAll("main section[id]");
 
-const sections = document.querySelectorAll("main section");
-const navigationLinks = document.querySelectorAll(".nav-links a");
+if ("IntersectionObserver" in window) {
+  const sectionObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const sectionId = entry.target.id;
 
-window.addEventListener("scroll", () => {
-
-    let currentSection = "home";
-
-    sections.forEach(section => {
-
-        const sectionTop = section.offsetTop - 150;
-
-        if (window.scrollY >= sectionTop) {
-            currentSection = section.getAttribute("id");
+          navItems.forEach((link) => {
+            link.classList.toggle(
+              "active",
+              link.getAttribute("href") === `#${sectionId}`
+            );
+          });
         }
+      });
+    },
+    {
+      rootMargin: "-30% 0px -60% 0px"
+    }
+  );
 
-    });
-
-    navigationLinks.forEach(link => {
-
-        link.classList.remove("active");
-
-        if (link.getAttribute("href") === "#" + currentSection) {
-            link.classList.add("active");
-        }
-
-    });
-
-});
+  sections.forEach((section) => {
+    sectionObserver.observe(section);
+  });
+}
